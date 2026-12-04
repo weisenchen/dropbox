@@ -19,6 +19,7 @@ Devin AI Agent 的完整使用指南和最佳实践：
 
 | 文件 | 说明 |
 |------|------|
+| `DEVIN_ORG_UNIT_ADMIN_GUIDE_2026_EN.md` | ⭐ **Org Unit 管理运营指南（英文）** - 组织单元设计与边界、RBAC/SCIM、预算树与分层限额、环境蓝图与 Rollout 健康度、安全策略、KPI 与 30/60/90 落地计划 |
 | `DEVIN_TEAM_ORG_ADMIN_OPERATIONS_GUIDE_2026.md` | ⭐ **Team Admin 运营指南** - 团队级日常运营与 ACU 优化（不含基础设施/权限） |
 | `DEVIN_ORG_ADMIN_COMPLETE_GUIDE_2026.md` | Org Admin 完全指南 - 企业级组织管理与安全治理 |
 | `GITHUB_COPILOT_SKILLS_SETUP_GUIDE_2026.md` | GitHub Copilot Skills 完全指南 - 项目级与全局 Skills 配置 |
